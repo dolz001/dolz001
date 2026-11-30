@@ -15,7 +15,7 @@ I'm learning Python and exploring software development, automation, and backend 
 - Python
 - Git & GitHub
 - PostgreSQL (Exploring)
-### specialties
+### My Experience
 -I have experience building Telegram bots with Python and continue to improve my development skill
 ### 🎯 My Goal
 To become a skilled software developer by building practical projects, improving my programming knowledge, and learning something new every day.
