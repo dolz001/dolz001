@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm DOLZ
 
-<!--
-**dolz001/dolz001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Programming Learner | Aspiring Backend Developer
 
-Here are some ideas to get you started:
+I'm learning Python and exploring software development, automation, and backend technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Learning
+- Python Programming
+- Functions, Loops and Data Structures
+- Backend Development
+- APIs and Database Fundamentals
+- Telegram Bot Development
+
+### 🛠️ Technologies
+- Python
+- Git & GitHub
+- PostgreSQL (Exploring)
+### specialties
+- i am very good with telegram bots development
+
+### 🎯 My Goal
+To become a skilled software developer by building practical projects, improving my programming knowledge, and learning something new every day.
+
+---
+
+**Building. Learning. Improving.**
